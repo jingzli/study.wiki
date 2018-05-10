@@ -1,7 +1,7 @@
 # Basic Syntax
 
 * Identifiers
- * Class Name: start with uppercase letter
+ ** Class Name: start with uppercase letter
  * Other: start with lowercase letter
 
 
