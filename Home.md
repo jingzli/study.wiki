@@ -5,9 +5,13 @@ Welcome to the study wiki!
 
 * [Basic Syntax](https://github.com/jingzli/Study/wiki/Python-Basic-Syntax)
 
-Web coding: https://www.tutorialspoint.com/codingground.htm
+Tools:
 
-Video: https://www.tutorialspoint.com/python_online_training/
+[Web coding](https://www.tutorialspoint.com/codingground.htm)
+
+Video: 
+
+[python_online_training](https://www.tutorialspoint.com//python_online_training/index.asp)
 
 TODO:
 
