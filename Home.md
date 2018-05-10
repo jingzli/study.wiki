@@ -1,7 +1,7 @@
 Welcome to the study wiki!
 
-[Python Study](https://github.com/jingzli/Study/python/wiki/Python-Study)
-* [Basic Syntax](https://github.com/jingzli/Study/python/wiki/Basic-Syntax)
+[Python Study](https://github.com/jingzli/Study/wiki/python/Python-Study)
+* [Basic Syntax](https://github.com/jingzli/Study/wiki/python/Basic-Syntax)
 
 Videos:
 
