@@ -4,13 +4,23 @@ Welcome to the study wiki!
 
 * [Basic Syntax](https://github.com/jingzli/Study/wiki/python/Basic-Syntax)
 
+Web coding: https://www.tutorialspoint.com/codingground.htm
+
+Video: https://www.tutorialspoint.com/python_online_training/
+
+TODO:
+
 # Git Hub: 
 
 Github user samples: 
 
-** https://github.com/mgorkove/tutorials
+* https://github.com/mgorkove/tutorials
 
-** https://github.com/DanielTakeshi
+* https://github.com/DanielTakeshi
+
+Video:
+
+[Navigating a GitHub Repository](https://www.youtube.com/watch?v=cII5ItmiYDY)
 
 
 
