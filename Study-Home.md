@@ -1,8 +1,8 @@
 Welcome to the study wiki!
 
-# Python Study:
+# [Python Study](https://github.com/jingzli/Study/wiki/Python-Study):
 
-* [Basic Syntax](https://github.com/jingzli/Study/wiki/python/Basic-Syntax)
+* [Basic Syntax](https://github.com/jingzli/Study/wiki/Python-Study/Basic-Syntax)
 
 Web coding: https://www.tutorialspoint.com/codingground.htm
 
