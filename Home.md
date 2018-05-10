@@ -5,9 +5,7 @@ Welcome to the study wiki!
 
 * [Basic Syntax](https://github.com/jingzli/Study/wiki/Python-Basic-Syntax)
 
-Tools:
 
-[Web coding](https://www.tutorialspoint.com/codingground.htm)
 
 Video: 
 
@@ -32,6 +30,8 @@ Video:
 [Navigating a GitHub Repository](https://www.youtube.com/watch?v=cII5ItmiYDY)
 
 
+# Tools:
 
+[Web coding](https://www.tutorialspoint.com/codingground.htm)
 
 
