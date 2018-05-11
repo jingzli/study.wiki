@@ -3,15 +3,7 @@ Welcome to the study wiki!
 
 # [Python Study](https://github.com/jingzli/Study/wiki/Python-Study):
 
-* [Basic Syntax](https://github.com/jingzli/Study/wiki/Python-Basic-Syntax)
 
-
-
-Video: 
-
-[python_online_training](https://www.tutorialspoint.com//python_online_training/index.asp)
-
-TODO:
 
 # Git Hub: 
 
